@@ -9,7 +9,7 @@
 Summary:	An advanced molecular editor for chemical purposes
 Name:		avogadro
 Group:		System/Libraries
-Version:	1.100.0
+Version:	2.0.0
 Release:	1
 License:	BSD
 Url:		https://www.openchemistry.org/projects/avogadro2/
@@ -67,7 +67,7 @@ Obsoletes:	%{name}-devel < 1.1.0-3
 Development Avogadro files.
 
 %prep
-%autosetup -p1 -n avogadroapp-%{version} -a1
+%autosetup -p1 -n avogadroapp-2.0.0 -a1
 
 
 # help cmake to find translations
