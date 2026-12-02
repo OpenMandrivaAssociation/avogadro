@@ -79,6 +79,7 @@ ln -s ${PWD}/avogadro-i18n-%{i18n_version}/ ../avogadro-i18n
 	-DENABLE_TESTING:BOOL=OFF \
 	-DBUILD_DOCUMENTATION:BOOL=ON \
         -DAvogadro_ENABLE_RPC=OFF \
+	-DUSE_PLOTTER:BOOL=OFF \
 	-G Ninja
 %ninja_build
 
